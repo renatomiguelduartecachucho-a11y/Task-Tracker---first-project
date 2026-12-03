@@ -1,16 +1,19 @@
 import datetime 
 
 class  task : 
-     def __init__ (self, title , information, due_time ):
+     def __init__ (self, title , information, due_time, status=False ):
          self.title = title 
          self.information = information
          self.due_time = due_time
-         if due_time  : 
-            print("Done") 
-         else : 
-            print("On going")
-
+         self.status = status
          
+     def show_status(self):
+      if self.status == True:
+            print("Done")
+      else:
+        print("On going")
+     def mark_as_done(self):
+      self.status = True    
 
 
 
