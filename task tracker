@@ -1,0 +1,117 @@
+import datetime 
+
+class  task : 
+     def __init__ (self, title , information, due_time ):
+         self.title = title 
+         self.information = information
+         self.due_time = due_time
+         if due_time  : 
+            print("Done") 
+         else : 
+            print("On going")
+
+         
+
+
+
+
+
+
+
+
+    
+        
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
